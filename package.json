@@ -1,0 +1,48 @@
+{
+  "name": "@mazhu/deploybot",
+  "version": "1.0.0",
+  "description": "一键部署 CLI 工具 - Git push 后自动部署到服务器",
+  "main": "dist/index.js",
+  "bin": {
+    "deploybot": "dist/cli.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsc --watch",
+    "prepublishOnly": "npm run build"
+  },
+  "keywords": [
+    "deploy",
+    "cli",
+    "devops",
+    "deployment",
+    "automation",
+    "ssh",
+    "docker",
+    "pm2"
+  ],
+  "author": "Mike Wang",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/deepdadou/deploybot.git"
+  },
+  "dependencies": {
+    "commander": "^12.0.0",
+    "chalk": "^4.1.2",
+    "inquirer": "^8.2.6",
+    "ssh2": "^1.15.0",
+    "js-yaml": "^4.1.0",
+    "chokidar": "^3.6.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20.0.0",
+    "@types/ssh2": "^1.11.18",
+    "@types/js-yaml": "^4.0.9",
+    "@types/inquirer": "^8.2.10",
+    "typescript": "^5.4.0"
+  },
+  "engines": {
+    "node": ">=16.0.0"
+  }
+}
